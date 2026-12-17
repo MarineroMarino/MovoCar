@@ -26,7 +26,7 @@ struct PinEntryView: View {
                     .ignoresSafeArea()
                 
                 VStack(spacing: 30) {
-                    Text("Introduce tu PIN")
+                    Text("Introduce los 4 últimos digitos de tú teléfono")
                         .font(.title)
                     
                     HStack(spacing: 15) {

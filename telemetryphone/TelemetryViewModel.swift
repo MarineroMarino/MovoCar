@@ -190,9 +190,9 @@ class TelemetryViewModel: NSObject, ObservableObject, CLLocationManagerDelegate 
             
             let congestionStatus: String
             if freeFlowSpeed > 0 && currentSpeed < (freeFlowSpeed * 0.7) {
-                congestionStatus = "congestionado"
+                congestionStatus = (currentSpeed/freeFlowSpeed).formatted(.percent)
             } else {
-                congestionStatus = "fluido"
+                congestionStatus = (currentSpeed/freeFlowSpeed).formatted(.percent)
             }
             
             return TrafficInfo(
